@@ -1,0 +1,12 @@
+/* Webfont: Lakaran-SemiBoldItalic */@font-face {
+    font-family: 'LakaranSemBdIta';
+    src: url('Lakaran-SemiBoldItalic.eot'); /* IE9 Compat Modes */
+    src: url('Lakaran-SemiBoldItalic.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('Lakaran-SemiBoldItalic.woff') format('woff'), /* Modern Browsers */
+         url('Lakaran-SemiBoldItalic.woff2') format('woff2'), /* Modern Browsers */
+         url('Lakaran-SemiBoldItalic.ttf') format('truetype'); /* Safari, Android, iOS */
+             font-style: italic;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+

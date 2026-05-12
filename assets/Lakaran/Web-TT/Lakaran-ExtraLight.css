@@ -1,0 +1,12 @@
+/* Webfont: Lakaran-ExtraLight */@font-face {
+    font-family: 'LakaranExtLt';
+    src: url('Lakaran-ExtraLight.eot'); /* IE9 Compat Modes */
+    src: url('Lakaran-ExtraLight.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('Lakaran-ExtraLight.woff') format('woff'), /* Modern Browsers */
+         url('Lakaran-ExtraLight.woff2') format('woff2'), /* Modern Browsers */
+         url('Lakaran-ExtraLight.ttf') format('truetype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+

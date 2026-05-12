@@ -1,0 +1,12 @@
+/* Webfont: Lakaran-Regular */@font-face {
+    font-family: 'Lakaran';
+    src: url('Lakaran-Regular.eot'); /* IE9 Compat Modes */
+    src: url('Lakaran-Regular.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('Lakaran-Regular.woff') format('woff'), /* Modern Browsers */
+         url('Lakaran-Regular.woff2') format('woff2'), /* Modern Browsers */
+         url('Lakaran-Regular.ttf') format('truetype'); /* Safari, Android, iOS */
+             font-style: normal;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+

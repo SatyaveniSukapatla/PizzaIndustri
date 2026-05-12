@@ -1,0 +1,12 @@
+/* Webfont: Lakaran-BlackItalicOutline */@font-face {
+    font-family: 'LakaranBlackOutline';
+    src: url('Lakaran-BlackItalicOutline.eot'); /* IE9 Compat Modes */
+    src: url('Lakaran-BlackItalicOutline.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('Lakaran-BlackItalicOutline.woff') format('woff'), /* Modern Browsers */
+         url('Lakaran-BlackItalicOutline.woff2') format('woff2'), /* Modern Browsers */
+         url('Lakaran-BlackItalicOutline.ttf') format('truetype'); /* Safari, Android, iOS */
+             font-style: italic;
+    font-weight: normal;
+    text-rendering: optimizeLegibility;
+}
+
